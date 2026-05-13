@@ -64,6 +64,7 @@ Route::delete('/candidato/{token}/entrega/{entrega}', [CandidatoController::clas
 
 // Gestión de pruebas y asignaciones (admin/moderador)
 Route::middleware(['auth', 'verified', 'role:admin|moderador'])->group(function () {
+    Route::get('/prueba-crud', fn() => view('prueba'))->name('prueba.crud');
     Route::get('/pruebas/{prueba}/preview', [PruebaController::class, 'preview'])->name('pruebas.preview');
     Route::resource('pruebas', PruebaController::class);
     Route::resource('asignaciones', AsignacionController::class)
