@@ -189,7 +189,7 @@
         <div id="tab-val" class="tab-content">
             <div class="card p-8">
                 <h2 class="text-lg font-bold text-white mb-2">Validaciones del Servidor</h2>
-                <p class="text-slate-500 text-sm mb-6">Obligatorio — no se acepta solo validación frontend.</p>
+                <p class="text-slate-500 text-sm mb-6">Las validaciones no deber solo frontend.</p>
 
                 <div class="grid md:grid-cols-2 gap-3 mb-6">
                     @foreach ([
